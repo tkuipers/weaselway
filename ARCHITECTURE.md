@@ -52,7 +52,9 @@ so pushing on past the edge (GNOME's hot corner) reaches the session as RDP rela
 the viewer reads them from Raw Input, and weaselwayd writes them to a second, relative uinput
 pointer. With `/mouse:relative` the viewer sends all motion that way. weaselwayd then reports where
 the pointer went, from the cursor plane, and the viewer holds the Windows cursor at that spot.
-The size of the session follows the viewer's window:
+With `/sdl-touchpad-raw` the viewer sends every touchpad contact, not only gestures of three or
+more fingers, and libinput moves the pointer with them; weaselwayd reports the position the same
+way while fingers move it. The size of the session follows the viewer's window:
 weaselwayd sets the mode on dxgdrm, and the compositor sees a hotplug event. The viewer has its own
 channel, `Weaselway::Display`, on which it reports two things about the monitor the window is on:
 
