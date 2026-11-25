@@ -47,7 +47,10 @@ page-flip event until then, and completes it on its next virtual vblank. A slow 
 slows the compositor down, and frames do not queue up.
 
 The client's keyboard, mouse and touchpad become uinput devices (input devices created from user
-space), which libinput handles like any others. The size of the session follows the viewer's window:
+space), which libinput handles like any others. Windows stops the cursor at the edge of the screen,
+so pushing on past the edge (GNOME's hot corner) reaches the session as RDP relative mouse events:
+the viewer reads them from Raw Input, and weaselwayd writes them to a second, relative uinput
+pointer. The size of the session follows the viewer's window:
 weaselwayd sets the mode on dxgdrm, and the compositor sees a hotplug event. The viewer has its own
 channel, `Weaselway::Display`, on which it reports two things about the monitor the window is on:
 
