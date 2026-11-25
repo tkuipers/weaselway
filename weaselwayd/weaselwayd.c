@@ -924,7 +924,7 @@ fetch_frame(struct weaselwayd *p, GError **error)
     update_cursor(p, &frame);
     if (frame.cursor_fd >= 0)
         close(frame.cursor_fd);
-    /* While relative motion moves the pointer, the client is told where the
+    /* While relative motion or touch input moves the pointer, the client is told where the
      * cursor plane went (rdp_server_set_pointer_position). */
     if (frame.flags & DXGDRM_FRAME_CURSOR)
         rdp_server_set_pointer_position(p->rdp, frame.cursor_x + frame.cursor_hot_x,
