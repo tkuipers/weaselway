@@ -422,6 +422,14 @@ blank the screen, for example a video player, the viewer passes this on.
 Windows then does not go to sleep on its own, and keeps the monitor on
 until you lock Windows. `powercfg /requests` lists the viewer while this holds.
 
+`ww-start-viewer /mouse:relative` is for games and 3D views that turn the
+camera with the mouse. While the viewer window has the focus, it captures
+the mouse and the keyboard and sends the mouse's motion as it is, so the
+mouse never stops at the edge of the screen. The cursor stays visible where
+the desktop puts its pointer. Right Shift+Right Ctrl+G releases and
+captures again, and switching to another window releases too. While the
+mouse is not captured, a note at the bottom of the window says so.
+
 To run a different build of the viewer, set `WEASELWAY_VIEWER`:
 
 ```sh

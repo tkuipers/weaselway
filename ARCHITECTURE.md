@@ -50,7 +50,9 @@ The client's keyboard, mouse and touchpad become uinput devices (input devices c
 space), which libinput handles like any others. Windows stops the cursor at the edge of the screen,
 so pushing on past the edge (GNOME's hot corner) reaches the session as RDP relative mouse events:
 the viewer reads them from Raw Input, and weaselwayd writes them to a second, relative uinput
-pointer. The size of the session follows the viewer's window:
+pointer. With `/mouse:relative` the viewer sends all motion that way. weaselwayd then reports where
+the pointer went, from the cursor plane, and the viewer holds the Windows cursor at that spot.
+The size of the session follows the viewer's window:
 weaselwayd sets the mode on dxgdrm, and the compositor sees a hotplug event. The viewer has its own
 channel, `Weaselway::Display`, on which it reports two things about the monitor the window is on:
 
