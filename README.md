@@ -649,7 +649,8 @@ viewer's hotkeys.
   [Requirements](#requirements). See [Updating](#updating) for `wsl --update`.
 - The scale factor of the Windows display is not passed on. Set the scale in
   the desktop's display settings.
-- Touchscreens are not forwarded. Touchpad gestures are.
+- A touchscreen works like a touchpad: a finger moves the pointer from
+  where it is, instead of touching the spot under it.
 - The viewer works only in the Windows session that started WSL. If WSL was
   started over SSH, from Remote Desktop or by a scheduled task,
   `ww-start-viewer` says so. Then run `wsl --shutdown` and start the distro
