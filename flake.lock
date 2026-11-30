@@ -10,11 +10,11 @@
         "wsl-kernel": "wsl-kernel"
       },
       "locked": {
-        "lastModified": 1794325289,
-        "narHash": "sha256-CBzzB+PrqUQ4OYx2H5Aib4GLg16BFTGayz8AZErMQ+g=",
+        "lastModified": 1796046249,
+        "narHash": "sha256-jURAmWMxCwzc59r9+X+dNiC8EMVQXWa/u9NJifm42HA=",
         "owner": "tkuipers",
         "repo": "dxgdrm",
-        "rev": "60167fab1d19ab42a51dde1105a0d377c553eeea",
+        "rev": "264e3f9e0a06f68eaadbe9db9442bd0a8728f2d6",
         "type": "github"
       },
       "original": {
@@ -145,11 +145,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1794299984,
-        "narHash": "sha256-Rc65J1ZD/SYgPPw7aSJV/OjSqR5Fwr1s8D7Ch2QPC4Y=",
+        "lastModified": 1795485597,
+        "narHash": "sha256-0CkkPIz4jZGFFZnoMQWidD5/hOpfeWcZQiqezhPLWfM=",
         "owner": "weaselway",
         "repo": "wsl-kernel",
-        "rev": "c7ffb91f2b33f34b1d908735d6eee47c5084d6d8",
+        "rev": "fa47ad4b8969afe5f1f4f5106496cf740e394ec2",
         "type": "github"
       },
       "original": {
